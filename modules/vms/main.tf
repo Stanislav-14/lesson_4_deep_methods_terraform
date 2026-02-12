@@ -1,5 +1,5 @@
 module "marketing-vm" {
-  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
+  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=v1.0.0"
   env_name       = var.vm_marketing[0]
   network_id     = var.network_id
   subnet_zones = [var.subnet_zone[0], var.subnet_zone[1]]
@@ -29,7 +29,7 @@ module "marketing-vm" {
 }
 
 module "analytics-vm" {
-  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
+  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=v1.0.0"
   env_name       = var.vm_analystics[0]
   network_id     = var.network_id
   subnet_zones = [ var.subnet_zone[0] ]
